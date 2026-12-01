@@ -59,7 +59,7 @@ AG_News_Classification/
 - Improve topic clustering quality.
 - Evaluate semantic similarity thresholds on more examples.
 - Add support for more news categories.
-- Deploy the application for public access.
+- Add live demo link and application screenshots.
 
 ## Author
 Developed as a Machine Learning and NLP portfolio project.
