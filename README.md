@@ -65,3 +65,20 @@ AG_News_Classification/
 
 ## Author
 Developed as a Machine Learning and NLP portfolio project.
+
+
+## Application Screenshots
+
+### NewsLens AI – Application Interface
+
+![Screenshot 1](screenshots/Screenshot%202026-12-01%20195249.png)
+![Screenshot 2](screenshots/Screenshot%202026-12-01%20195432.png)
+![Screenshot 3](screenshots/Screenshot%202026-12-01%20195512.png)
+![Screenshot 4](screenshots/Screenshot%202026-12-01%20195558.png)
+![Screenshot 5](screenshots/Screenshot%202026-12-01%20200146.png)
+![Screenshot 6](screenshots/Screenshot%202026-12-01%20200220.png)
+![Screenshot 7](screenshots/Screenshot%202026-12-01%20200258.png)
+![Screenshot 8](screenshots/Screenshot%202026-12-01%20200549.png)
+![Screenshot 9](screenshots/Screenshot%202026-12-01%20200807.png)
+![Screenshot 10](screenshots/Screenshot%202026-12-01%20200939.png)
+![Screenshot 11](screenshots/Screenshot%202026-12-01%20201152.png)
