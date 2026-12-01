@@ -1,7 +1,9 @@
 # NewsLens AI 📰
 
 **An AI-powered news analysis application using Machine Learning and Natural Language Processing.**
+## Project Architecture
 
+![NewsLens AI Architecture](mermaid-diagram.png)
 ## Project Overview
 NewsLens AI classifies news articles into categories, finds semantically similar news, detects duplicate-like articles, explores topics, and analyzes news trends.
 
