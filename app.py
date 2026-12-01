@@ -405,3 +405,33 @@ st.dataframe(
     display_df[["text", "topic_cluster"]].head(10),
     use_container_width=True
 )
+
+# Similar News Finder
+st.header("🔎 Similar News Finder")
+
+search_query = st.text_area(
+    "Enter a news topic or article:",
+    key="similar_news_query"
+)
+
+if st.button("Find Similar News"):
+    if search_query.strip():
+        query_embedding = semantic_model.encode([search_query])
+
+        similarity_scores = cosine_similarity(
+            query_embedding, news_embeddings
+        )[0]
+
+        top_indices = np.argsort(similarity_scores)[::-1][:5]
+
+        results = similarity_df.iloc[top_indices].copy()
+        results["Similarity Score"] = (
+            similarity_scores[top_indices] * 100
+        ).round(2)
+
+        st.dataframe(
+            results[["text", "Similarity Score"]],
+            use_container_width=True
+        )
+    else:
+        st.warning("Please enter a news article or topic.")
