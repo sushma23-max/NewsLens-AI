@@ -23,6 +23,8 @@ similarity_df = joblib.load(MODEL_DIR / "similarity_df.pkl")
 kmeans = joblib.load(MODEL_DIR / "news_topic_kmeans.pkl")
 
 # NLP preprocessing tools
+nltk.download("stopwords", quiet=True)
+nltk.download("wordnet", quiet=True)
 stop_words = set(stopwords.words("english"))
 stop_words = stop_words - {"no", "not", "nor"}
 lemmatizer = WordNetLemmatizer()
